@@ -21,6 +21,6 @@ describe('FooterComponent', () => {
     expect(component).toBeTruthy();
     const appNameDe = fixture.debugElement.query(By.css('p'))
       .nativeElement as HTMLParagraphElement;
-    expect(appNameDe.textContent).toContain('Pokemon Summary App 2023');
+    expect(appNameDe.textContent).toContain('Pokemon Summary App 2027');
   });
 });
